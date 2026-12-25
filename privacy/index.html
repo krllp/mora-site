@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy — MORA Suite (Mora Pulse)</title>
-  <meta name="description" content="MORA Suite Privacy Policy: 100% on-device processing, zero personal data collected, no accounts, no analytics, no tracking.">
+  <title>Privacy Policy — MORA Suite (Pulse, Drift, Rest &amp; Unwind)</title>
+  <meta name="description" content="MORA Suite Privacy Policy for Mora Pulse, Mora Drift, Mora Rest, and Mora Unwind: 100% on-device processing, Data Not Collected, no accounts, no analytics.">
   <link rel="icon" type="image/png" href="../assets/mora-pulse-default-1024.png">
   <link rel="stylesheet" href="../assets/style.css">
   <script src="../assets/theme.js" defer></script>
@@ -13,7 +13,7 @@
   <div class="wrap">
     <header class="topbar">
       <a class="brand" href="../">
-        <img src="../assets/mora-pulse-default-1024.png" data-light="../assets/mora-pulse-default-1024.png" data-dark="../assets/mora-pulse-dark-1024.png" alt="MORA Pulse icon">
+        <img src="../assets/mora-pulse-default-1024.png" data-light="../assets/mora-pulse-default-1024.png" data-dark="../assets/mora-pulse-dark-1024.png" alt="MORA Suite icon">
         <span>MORA Suite</span>
       </a>
       <nav class="nav" aria-label="Primary">
@@ -31,48 +31,51 @@
 
     <p class="eyebrow">Privacy Policy</p>
     <h1>Zero Data Collected.</h1>
-    <p class="meta-date">Effective Date: December 24, 2026 &middot; Applies to Mora Pulse (iOS &amp; watchOS) and the MORA Suite</p>
+    <p class="meta-date">Effective Date: December 25, 2026 &middot; Applies to Mora Pulse (iOS &amp; watchOS), Mora Drift, Mora Rest, Mora Unwind, and the MORA Suite</p>
 
     <article class="card">
       <h2>1. Plain-English Summary</h2>
-      <p><strong>Mora Pulse does not collect, store, transmit, sell, or share any personal data.</strong> There are no user accounts, no cloud servers storing your usage history, no third-party analytics SDKs, and no advertising trackers.</p>
-      <p>On the Apple App Store Privacy Nutrition Label, Mora Pulse declares: <strong>Data Not Collected</strong>.</p>
+      <p><strong>MORA Suite apps (Mora Pulse, Mora Drift, Mora Rest, and Mora Unwind) do not collect, store, transmit, sell, or share any personal data.</strong> There are no user accounts, no cloud servers storing your notes or sleep logs, no AI chat backends, no third-party analytics SDKs, and no advertising trackers.</p>
+      <p>On the Apple App Store Privacy Nutrition Label, every MORA Suite app declares: <strong>Data Not Collected</strong>.</p>
     </article>
 
     <article class="card">
       <h2>2. What Stays Strictly On Your Device</h2>
-      <p>To remember your comfort settings between sessions, Mora Pulse stores a small set of local preferences using Apple's on-device <code>UserDefaults</code> (and local App Group storage shared strictly between your iPhone app, Lock Screen widget, and paired Apple Watch):</p>
+      <p>To preserve your settings and entries between sessions, MORA apps store data exclusively on your device using Apple's local <code>UserDefaults</code> and local App Group container (<code>group.com.mora.suite</code>, shared strictly on-device between installed MORA apps, their Lock Screen widgets, and a paired Apple Watch):</p>
       <ul>
-        <li>Selected circadian display preference and night-mode start hour;</li>
-        <li>Preferred haptic intensity, Bilateral BPM tempo, and Static Calm Mode setting;</li>
-        <li>Onboarding completion state and optional personal rhythm preference;</li>
-        <li>Cached StoreKit subscription entitlement status for offline use.</li>
+        <li><strong>All Apps:</strong> Circadian display preferences, night-mode start hour, studio voice selection, accessibility/Static Calm preferences, and cached StoreKit 2 subscription entitlement status for offline use.</li>
+        <li><strong>Mora Pulse:</strong> Preferred breathing cadence, haptic intensity, Bilateral BPM tempo, and grounding script selection.</li>
+        <li><strong>Mora Drift:</strong> Preferred Cognitive Shuffling mode, pacing, excluded trigger categories, Warm Night Bed tone/volume, and temporary <em>Park Thought</em> notes (automatically pruned after 24 hours).</li>
+        <li><strong>Mora Rest:</strong> Local Consensus Sleep Diary entries, CBT-I Sleep Window targets, Gentle Mode preference, and completed audio lesson progress. When you export a 1-page PDF clinician report, the PDF is generated 100% locally and shared only to the destination you explicitly choose via the iOS share sheet.</li>
+        <li><strong>Mora Unwind:</strong> Local Worry Window schedule, sealed worry notes, 2-minute action steps, and ATT session duration preference.</li>
       </ul>
-      <p>None of this information ever leaves your device or is accessible to the developer. Deleting the app removes all locally stored preferences.</p>
+      <p>None of this information ever leaves your device or is accessible to the developer. Deleting an app removes its locally stored data.</p>
     </article>
 
     <article class="card">
       <h2>3. In-App Purchases &amp; Subscriptions</h2>
-      <p>Optional subscriptions (Mora Pulse Pro and Mora All-Access Suite) are processed exclusively by <strong>Apple</strong> through StoreKit 2. We never see or receive your payment details, billing address, Apple ID, or personal identity. Apple's handling of purchase transactions is governed by the <a class="inline-link" href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a>.</p>
+      <p>Optional subscriptions (Weekly, Single-App Annual, and Mora All-Access Suite Annual) are processed exclusively by <strong>Apple</strong> through StoreKit 2. We never see or receive your payment details, billing address, Apple ID, or personal identity. Apple's handling of purchase transactions is governed by the <a class="inline-link" href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a>.</p>
     </article>
 
     <article class="card">
-      <h2>4. Audio, Haptics &amp; Health Data</h2>
+      <h2>4. Permissions, Audio &amp; Health Data</h2>
       <ul>
-        <li><strong>Audio &amp; Optional On-Device Dictation:</strong> Mora Pulse never requests microphone access. Mora Drift offers an optional voice dictation button inside <em>Park Thought</em> that runs strictly offline on your iPhone (<code>requiresOnDeviceRecognition = true</code>); microphone audio is processed in memory only and is never recorded, stored, or sent to any server.</li>
-        <li><strong>No HealthKit Collection:</strong> Mora Pulse does not read from or write to Apple Health.</li>
+        <li><strong>Microphone &amp; On-Device Dictation:</strong> <em>Mora Pulse</em>, <em>Mora Rest</em>, and <em>Mora Unwind</em> never request microphone or speech recognition access. <em>Mora Drift</em> offers an optional voice dictation button inside <em>Park Thought</em> that runs strictly offline on your iPhone (<code>requiresOnDeviceRecognition = true</code>); microphone audio is processed in memory only and is never recorded, saved, or sent to any server.</li>
+        <li><strong>Bundled Offline Audio:</strong> All MORA studio voices and CBT-I audio lessons are bundled inside the apps and play 100% offline with zero network requests.</li>
+        <li><strong>Optional Local Notifications:</strong> <em>Mora Rest</em> (optional 45-minute Wind-Down Buffer) and <em>Mora Unwind</em> (optional daily 15-minute Worry Window reminder) request notification permission only if you explicitly toggle them on in Settings. All reminders are scheduled locally on your iPhone with zero remote push servers.</li>
+        <li><strong>No HealthKit Collection:</strong> No MORA Suite app reads from or writes to Apple Health.</li>
         <li><strong>No Location Tracking:</strong> Circadian display schedules use your device's local system clock only—never GPS or location services.</li>
       </ul>
     </article>
 
     <article class="card">
       <h2>5. Children's Privacy</h2>
-      <p>Because Mora Pulse collects no personal information from any user, it does not knowingly collect personal information from children under 13 (or the applicable age of digital consent in your jurisdiction).</p>
+      <p>Because MORA Suite apps collect no personal information from any user, we do not knowingly collect personal information from children under 13 (or the applicable age of digital consent in your jurisdiction).</p>
     </article>
 
     <article class="card">
       <h2>6. Changes &amp; Contact</h2>
-      <p>If we ever update this Privacy Policy, the revised version will be posted on this page with an updated effective date. For any privacy questions, please email <a class="inline-link" href="mailto:kirill.popov.job@gmail.com?subject=Mora%20Pulse%20Privacy">kirill.popov.job@gmail.com</a> or visit our <a class="inline-link" href="../support/">Support page</a>.</p>
+      <p>If we ever update this Privacy Policy, the revised version will be posted on this page with an updated effective date. For any privacy questions, please email <a class="inline-link" href="mailto:kirill.popov.job@gmail.com?subject=MORA%20Suite%20Privacy">kirill.popov.job@gmail.com</a> or visit our <a class="inline-link" href="../support/">Support page</a>.</p>
     </article>
 
     <footer class="footer">
