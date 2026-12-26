@@ -198,16 +198,17 @@ body::before {
 
 .hero-icons {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   align-items: center;
-  gap: 14px;
+  gap: 12px;
   margin: 0 auto 24px;
 }
 
 .hero-icons img {
-  width: 66px;
-  height: 66px;
-  border-radius: 16px;
+  width: 58px;
+  height: 58px;
+  border-radius: 14px;
   box-shadow: 0 14px 30px var(--shadow);
   transition: transform 0.22s ease;
 }
